@@ -1,0 +1,53 @@
+.overlay {
+  z-index: -1;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  height: 200px;
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-title {
+  font-size: 30px;
+  color: black;
+}
+
+.modal-content {
+  font-size: 18px;
+  color: black;
+}
+
+.button {
+  height: 25px;
+  width: 45px;
+  margin: 5px;
+  border: none;
+  border-radius: 15px;
+  background-color: blanchedalmond;
+}
+
+.button-close {
+
+  border: none;
+  background-color: rgb(79, 96, 246);
+  border-radius: 50%;
+  position: absolute;
+  top: 33%;
+  right: 22%;
+
+}

@@ -1,0 +1,40 @@
+.bigmodal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.bigmodal {
+    position: relative;
+    background: #fff;
+    padding: 24px;
+    border-radius: 10px;
+    min-width: 320px;
+    max-width: 500px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.bigmodal-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.bigmodal-title {
+    margin: 0 0 12px;
+}
+
+.bigmodal-content {
+    margin-top: 12px;
+}

@@ -1,23 +1,46 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import Video from './Video/video'
-import { VIDEOS } from './videos'
 import './App.css'
+import Modal from './Modal/modal'
+import Counter from './Modal/counter'
+import TextToggle from './Modal/textToggle'
+import ColorSwitcher from './Modal/colorSwitcher'
+import TimeButton from './Modal/timeButton'
+import NameForm from './Modal/form'
+import RegistrationForm from './Modal/registrationForm'
+import PostForm from './Modal/postForm'
+import BigModal from './Modal/bigModal'
 
 function App() {
+  const [isOpen, setIsOpen] = useState(false)
   return (
+
     <>
-      <div className='video-container'>
-        {/* <Video title="Видео 2" channelName="bestPract" img={reactLogo}/> */}
-        {VIDEOS.map((video) => {
-          return (<Video
-          key={video.id}
-            title={video.title}
-            channelName={video.channelName}
-            img={video.img}
-          />)
-        })}
-      </div>
+      {/* <PostForm/>
+    <RegistrationForm/>
+    <NameForm/>
+    <TimeButton/>
+    <ColorSwitcher></ColorSwitcher>
+    <TextToggle></TextToggle>
+    <br />
+      <Counter></Counter> */}
+
+      <button onClick={() => setIsOpen(true)}>
+        Открыть модалку
+      </button>
+
+      <BigModal
+        isOpen={isOpen}
+        onClose={() => setIsOpen(false)}
+        title="Another title"
+      >
+        <p>Lorem ipsum dolor sit amet.</p>
+        
+      </BigModal>
+
+      {/* <Modal title="О нас">
+        <p>Наша команда разрабатывает образовательные проекты на React.</p>
+      </Modal> */}
+
     </>
   )
 }
