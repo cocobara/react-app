@@ -10,7 +10,20 @@ import RegistrationForm from './Modal/registrationForm'
 import PostForm from './Modal/postForm'
 import BigModal from './Modal/bigModal'
 
+import ToDoList from './components/toDoList'
+import UserList from './components/userList'
+import { DATA } from './components/UserListData'
+
+
+
+
 function App() {
+  const [filter, setFilter] = useState('all')
+
+  const filteredUsers = DATA.filter(user => {
+    if (filter === 'all') return true
+    return user.profession === 'Chemist'
+  })
   const [isOpen, setIsOpen] = useState(false)
   return (
 
@@ -34,12 +47,36 @@ function App() {
         title="Another title"
       >
         <p>Lorem ipsum dolor sit amet.</p>
-        
+
       </BigModal>
 
       {/* <Modal title="О нас">
         <p>Наша команда разрабатывает образовательные проекты на React.</p>
       </Modal> */}
+
+
+      {/* <button
+        onClick={() => setFilter('chemist')}
+        className="top-button">
+        Выбрать только Химиков
+      </button>
+      <button
+        onClick={() => setFilter('all')}
+        className="top-button">
+        Показать всех
+      </button>
+
+      <div className="person-card">
+        {filteredUsers.map(data => (
+          <UserList
+            key={data.id}
+            name={data.name}
+            profession={data.profession}
+          />
+        ))}
+      </div> */}
+
+
 
     </>
   )
